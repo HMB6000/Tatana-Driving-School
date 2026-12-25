@@ -1,24 +1,32 @@
 # Tatana Driving School
 
-create a driving school website based on this flyer
+Landing website for **Tatana Driving School** in Tembisa, South Africa — helping prospective learners book **Code 8** and **Code 10** driving lessons.
 
-This project was built with [Lovable](https://lovable.dev).
+## Highlights
 
-## Build with Lovable
+- **Services & Special Pricing**: Cash and 3-month instalment packages for Code 8 and Code 10 (with or without Learner's), single lessons, and Code 10 test-day truck hire.
+- **Location**: Tembisa, Winnie Mandela Zone 5, Next to Phumulani Mall, Stand No. 5875.
+- **Contact**:
+  - WhatsApp: `082 402 8550`
+  - Call: `082 599 7482`, `074 363 1115`, `076 822 0106`
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/03511a4c-75c5-4b78-b586-1d755e41163d).
+## Tech Stack
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- React 19 + TypeScript
+- TanStack Start & TanStack Router (SSR file-based routing)
+- Tailwind CSS v4
+- Vite 8 + Nitro
+- Lucide React icons
+- Vitest & Testing Library
 
-## Development
+## Scripts
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```bash
+npm install      # Install dependencies
+npm run dev      # Start local dev server
+npm run build    # Build for production
+npm run preview  # Preview production build
+npm test         # Run unit tests
+npm run lint     # Run ESLint & Prettier checks
+npm run format   # Format files with Prettier
 ```
